@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato — Agronegócio</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../videos/style.css">
+</head>
+<body>
+
+    <span id="topo"></span>
+
+    <!-- HEADER E NAVEGAÇÃO -->
+    <header>
+        <nav>
+            <a href="index.html" class="nav-logo">✦ AgroBrasil</a>
+            <ul class="nav-links">
+                <li><a href="../videos/index.html">Início</a></li>
+                <li><a href="../Galeria/galeria.html">Galeria & Mídia</a></li>
+                <li><a href="../paginas/videos/dados.html">Dados & Tabelas</a></li>
+                <li><a href="contato.html" class="ativo">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+
+            <section style="padding-top: 4rem;">
+                <h1>Contato</h1>
+                <h2>Pesquisa sobre Agronegócio</h2>
+                <p style="text-align:center; max-width:600px; margin:0 auto 2rem;">
+                    Preencha o formulário para compartilhar suas opiniões sobre o agronegócio,
+                    produção rural e tecnologia no campo.
+                </p>
+            </section>
+
+            <!-- FORMULÁRIO -->
+            <section id="formulario">
+                <div class="form-container">
+
+                    <form action="#" method="post">
+
+                        <fieldset>
+                            <legend>Identificação</legend>
+
+                            <div class="form-group">
+                                <label>Nome Completo *</label>
+                                <input type="text" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label>E-mail *</label>
+                                <input type="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Idade</label>
+                                <input type="number">
+                            </div>
+
+                            <div class="form-group">
+                                <label>País *</label>
+                                <select required>
+                                    <option disabled selected>Selecione</option>
+                                    <option>Brasil</option>
+                                    <option>Portugal</option>
+                                    <option>Estados Unidos</option>
+                                </select>
+                            </div>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Área de Interesse</legend>
+
+                            <div class="form-group">
+                                <label>Qual área do agro mais te interessa? *</label>
+
+                                <label><input type="radio" name="area" required> Agricultura</label>
+                                <label><input type="radio" name="area"> Pecuária</label>
+                                <label><input type="radio" name="area"> Tecnologia Rural</label>
+                                <label><input type="radio" name="area"> Sustentabilidade</label>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Quais áreas você acompanha? *</label>
+
+                                <label><input type="checkbox"> Soja</label>
+                                <label><input type="checkbox"> Milho</label>
+                                <label><input type="checkbox"> Café</label>
+                                <label><input type="checkbox"> Pecuária</label>
+                                <label><input type="checkbox"> Exportação</label>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Nível de conhecimento</label>
+                                <select>
+                                    <option>Iniciante</option>
+                                    <option>Intermediário</option>
+                                    <option>Avançado</option>
+                                </select>
+                            </div>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Mensagem</legend>
+
+                            <div class="form-group">
+                                <textarea placeholder="Escreva sua opinião sobre o agronegócio..."></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Avalie o site:</label>
+                                <input type="range" min="1" max="10">
+                            </div>
+
+                            <div class="form-group">
+                                <label>
+                                    <input type="checkbox">
+                                    Quero receber novidades do agronegócio
+                                </label>
+                            </div>
+
+                            <div class="form-group">
+                                <label>
+                                    <input type="checkbox" required>
+                                    Aceito os termos *
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <input type="reset" value="Limpar">
+                        <input type="submit" value="Enviar">
+
+                    </form>
+
+                </div>
+            </section>
+</body>
+</html>
